@@ -6,4 +6,11 @@ document.addEventListener('DOMContentLoaded', function() {
         alert("Hola! Soy el div");
     })
 
+    let button = document.getElementById("boton");
+
+    button.addEventListener("click", function(event){
+        event.stopPropagation();
+        alert("Hola!");
+    })
+
 });
